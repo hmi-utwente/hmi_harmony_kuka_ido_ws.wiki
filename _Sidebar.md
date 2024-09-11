@@ -4,7 +4,7 @@
 * [Getting started][Getting started]
 * [Robot Programming][Robot programming]
 
-[First page]: https://github.com/ArjFaber/Harmony_UT/wiki
-[Introduction]: https://github.com/ArjFaber/Harmony_UT/wiki/Introduction
-[Getting started]: https://github.com/ArjFaber/Harmony_UT/wiki/Getting-Started
-[Robot programming]: https://github.com/ArjFaber/Harmony_UT/wiki/Robot-Programming
+[First page]: https://github.com/hmi-utwente/hmi_harmony_kuka_ido_ws/wiki
+[Introduction]: https://github.com/hmi-utwente/hmi_harmony_kuka_ido_ws/wiki/Introduction
+[Getting started]: https://github.com/hmi-utwente/hmi_harmony_kuka_ido_ws/wiki/Getting-Started
+[Robot programming]: https://github.com/hmi-utwente/hmi_harmony_kuka_ido_ws/wiki/Robot-Programming
